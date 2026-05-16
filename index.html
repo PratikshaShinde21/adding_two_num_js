@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM</title>
+</head>
+<body>
+    Enter Number 1 : <br>
+    <input type="text" id="num1"> <br> <br>
+    
+    Enter Number 2 : <br>
+    <input type="text" id="num2"> <br> <br>
+
+    <p id="ans">Answer :</p> <br>
+
+    <button type="button" onclick="CalculateSum()">Calculate Sum</button> <br> <br>
+    <button type="button" onclick="ResetSum()">Reset Sum</button>
+
+    <script>
+        const inputval1 = document.getElementById("num1");
+        const inputval2 = document.getElementById("num2");
+        const ansText = document.getElementById("ans");
+
+        function CalculateSum() {
+            const val1 = parseInt(inputval1.value);
+            const val2 = parseInt(inputval2.value);
+            const sum  = val1 + val2;
+            ansText.innerText = `Answer : ${sum}`;
+        }
+
+        function ResetSum() {
+            inputval1.value = "";
+            inputval2.value = "";
+            ansText.innerText = "Answer :";
+        }
+    </script>
+    
+</body>
+</html>
